@@ -5,4 +5,4 @@
 
 * [CRUD on products table](https://github.com/AGH-Studies-BD-Northwind-Project/BazyDanych-Projekt/wiki/CRUD-on-product-table)
 * [Add order]
-* [Generate reports](https://github.com/AGH-Studies-BD-Northwind-Project/BazyDanych-Projekt/wiki/Generate-Reports}
+* [Generate reports](https://github.com/AGH-Studies-BD-Northwind-Project/BazyDanych-Projekt/wiki/Generate-Reports)
