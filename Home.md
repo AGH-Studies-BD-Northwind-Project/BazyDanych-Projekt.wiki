@@ -5,7 +5,7 @@ The aim of the project is to implement a system that performs basic operations i
 ### Implemented features in application:
 
 * [CRUD on product table](https://github.com/AGH-Studies-BD-Northwind-Project/BazyDanych-Projekt/wiki/CRUD-on-product-table)
-* [Create order](https://github.com/AGH-Studies-BD-Northwind-Project/BazyDanych-Projekt/wiki/Add-order)
+* [Add order](https://github.com/AGH-Studies-BD-Northwind-Project/BazyDanych-Projekt/wiki/Add-order)
 * [ToDo] [Generate reports](https://github.com/AGH-Studies-BD-Northwind-Project/BazyDanych-Projekt/wiki/Generate-Reports)
 
 ### Apperance of the hompege of the application
