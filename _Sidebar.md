@@ -1,7 +1,7 @@
-** Database Project for studies**
+**Database Project for studies**
 * [Home]
 
-** Implemented funcionalities in app **
+**Implemented funcionalities in app**
 
 * [CRUD on products table]
 * [Add order]
